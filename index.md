@@ -1,6 +1,6 @@
 # Alaric Dinh
 
-### Placeholder Contact Info
+Contact me at adinh13@gmail.com
 
 Hi there! I am an undergraduate student doing a dual major in Crop and Soil Science and Data science. I’m interested in leveraging technologies and our understanding of science and mathematics to better agronomic outlooks and enhance food security. Current technologies offer a multitude of ways that farmers can improve yields, reduce inputs, and improve economic outlooks yet the applications of these technologies have yet to be fully discovered. 
 
@@ -17,3 +17,7 @@ My aim is to provide farmers with the access and know-how to utilize novel data 
 
 ## Projects
 Maize Cropping Events PCA - https://github.com/adinh132/Instructional-PCA-
+
+## Résumé
+
+[Download my resume](2026pdf_resume.pdf)   
