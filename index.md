@@ -2,7 +2,7 @@
 
 ## Contact
 
-[adinh13@gmail.com](mailto:adinh13@gmail.com)  
+[adinh13@tutamail.com](mailto:adinh13@tutamail.com)  
 
 ## Bio
 
@@ -15,13 +15,17 @@ My aim is to provide farmers with the access and know-how to utilize novel data 
 - Python: Automate office tasks and utilize packages such as NumPy to analyze data and perform scientific calcuations
 - R (tidyverse): Perform statistical analysis and generate publication ready visuals
 - ARC GIS Pro: Perform geospatial analysis and generate publication ready maps 
-- HPLC Solid Phase Extraction: Quantify analytes of interest in biological matrices
-- Problem Solving: Utilize existing methodology or generating novel methods to solve problems
+- Problem Solving: Utilize existing methodology or generating novel methods to tackle issues
 - Critical Thinking: Analyze complex real-world problems 
 
 ## Projects
 [Maize Cropping Events PCA](https://github.com/adinh132/Instructional-PCA-)
 
+## Where I'm Headed
+
+Geospatial data science and the applications of remote sensing in agriculture are what interest me most. Integration of field level drone imagery with ground based sensors prove a promising tool of the modern farmer, that I would like to explore. Vegetation indices and soil moisture indices can provide farmers with cm level resolution indicating exactly where resources, water, pesticides, and or fertilizer are needed or where locations of over application. Reduction of unnecessary applications can save farmers money, protect natural and agroecosystems, and improve crop health. I plan to get my drone license and get boots on the ground experience obtaining spectral data via drones, making applications, and general field scouting. 
+
+The management, analysis, and interpretation of such large quantities of data can presents a good opportunity for applications of machine learning models. Future projects are planned for analysis of large field-level spectral datasets and the application of CNNs to attempt to create prediction models for crop stress or disease presence in important food crops such as potatoes, carrots, or onions. 
 ## Résumé
 
 [Download my resume](2026pdf_resume.pdf)   
