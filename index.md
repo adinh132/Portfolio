@@ -28,4 +28,4 @@ Geospatial data science and the applications of remote sensing in agriculture ar
 The management, analysis, and interpretation of such large quantities of data presents a good opportunity for applications of machine learning models. Future projects are planned for analysis of large field-level spectral datasets and the application of CNNs to attempt to create prediction models for crop stress or disease presence in important food crops such as potatoes, carrots, or onions. Additional projects will utilize multiangular satellite imagery to assess surface feature variation and identify locations of leaching and soil erosion. Collaboration will be a major part of each of these endeavors and if your research interests align with mine please contact me!   
 ## Résumé
 
-[Download my resume](2026pdf_resume.pdf)   
+[Download my resume](Public_Resume_Redacted.docx)   
