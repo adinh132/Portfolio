@@ -20,6 +20,7 @@ My aim is to provide farmers with the access and know-how to utilize novel data 
 
 ## Projects
 [Maize Cropping Events PCA](https://github.com/adinh132/Instructional-PCA-)
+[Amazon Change Detection with Google Earth Engine](https://github.com/adinh132/amazon-forest-and-dam-remote-sensing)
 
 ## Where I'm Headed
 
